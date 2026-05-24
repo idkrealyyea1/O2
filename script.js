@@ -345,7 +345,7 @@ function initMenu() {
    ========================================== */
 function sendOrderViaWhatsApp() {
   // ← Replace with your real WhatsApp number (country code, no + or spaces)
-  const WHATSAPP_NUMBER = '970599000000';
+  const WHATSAPP_NUMBER = '972567439846';
 
   // Build message
   let itemsList = cart.map(c =>
