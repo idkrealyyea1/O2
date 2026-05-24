@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="O2 — A futuristic luxury dining experience. Where flavor breathes.">
+  <meta name="theme-color" content="#0F0505">
+  <title>O2 — Premium Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scroll-progress"></div>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scroll-top" title="Back to top" aria-label="Scroll to top">↑</button>
+
+  <!-- THEME TOGGLE -->
+  <button id="theme-toggle" title="Toggle theme" aria-label="Toggle theme">🌙</button>
+
+  <!-- MUSIC TOGGLE -->
+  <button id="music-toggle" title="Toggle Ambient Music" aria-label="Toggle music">🎵</button>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-logo">O2</div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    <div class="loader-text">Crafting Your Experience</div>
+  </div>
+
+  <!-- CART TOAST -->
+  <div id="cart-toast" role="alert">
+    <span class="toast-icon">🛒</span>
+    <span>Item added to cart</span>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="O2 Home">O2</a>
+
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#chef">Chef</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#reservation">Reserve</a></li>
+    </ul>
+
+    <a href="#reservation" class="nav-book-btn">Book Table</a>
+
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" role="dialog" aria-label="Mobile navigation">
+    <a href="#hero">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#chef">Chef</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#offers">Offers</a>
+    <a href="#reservation">Reserve</a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="hero" aria-label="Hero">
+    <div class="hero-bg-img" role="presentation"></div>
+    <div class="hero-grid-overlay" role="presentation"></div>
+    <div class="hero-particles" role="presentation"></div>
+    <div class="hero-mouse-glow" role="presentation"></div>
+
+    <!-- Floating Food Cards -->
+    <div class="floating-card" aria-hidden="true">
+      <img src="images/burgers/volcano_burger.jpg" alt="" width="48" height="48">
+      <div>
+        <div class="fc-name">Volcano Burger</div>
+        <div class="fc-price">$18</div>
+      </div>
+    </div>
+    <div class="floating-card" aria-hidden="true">
+      <img src="images/drinks/crimson_cocktail.jpg" alt="" width="48" height="48">
+      <div>
+        <div class="fc-name">Crimson Ritual</div>
+        <div class="fc-price">$14</div>
+      </div>
+    </div>
+    <div class="floating-card" aria-hidden="true">
+      <img src="images/desserts/lava_cake.jpg" alt="" width="48" height="48">
+      <div>
+        <div class="fc-name">Lava Obsidian</div>
+        <div class="fc-price">$16</div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Live badge -->
+      <div class="hero-badge">
+        <span class="hero-badge-dot">🍽️</span>
+        <span><span id="live-dining">12</span> guests dining right now</span>
+      </div>
+
+      <!-- Rating -->
+      <div class="hero-rating">
+        ★★★★★ <span style="color:rgba(255,255,255,0.5);font-weight:400">4.9 · Michelin Starred</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-1">Taste Beyond</span>
+        <span class="line-2">Oxygen.</span>
+      </h1>
+      <p class="hero-tagline">Where every meal is a masterpiece, every moment a memory.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary"><span>Explore Menu</span></a>
+        <a href="#reservation" class="btn-outline">Book a Table</a>
+        <a href="#chef" class="btn-outline">Meet the Chef</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS
+       ============================================================ -->
+  <section id="stats" aria-label="Our achievements">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-num" data-target="1200000" data-suffix="+" data-prefix="">0</div>
+        <div class="stat-label">Meals Served</div>
+      </div>
+      <div class="stat-item reveal delay-1">
+        <div class="stat-num" data-target="98000" data-suffix="+" data-prefix="">0</div>
+        <div class="stat-label">Happy Guests</div>
+      </div>
+      <div class="stat-item reveal delay-2">
+        <div class="stat-num" data-target="12" data-suffix="" data-prefix="">0</div>
+        <div class="stat-label">Global Branches</div>
+      </div>
+      <div class="stat-item reveal delay-3">
+        <div class="stat-num" data-target="47" data-suffix="" data-prefix="">0</div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section id="about" aria-label="About O2">
+    <div class="about-img-wrap reveal-left">
+      <img class="about-img-main" src="images/gallery/interior.jpg" alt="O2 restaurant interior — a luxurious dark ambiance with glowing accents">
+      <div class="about-img-badge">
+        <div class="badge-num">7+</div>
+        <div class="badge-label">Years of Mastery</div>
+      </div>
+    </div>
+
+    <div class="about-content reveal-right">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">Born from<br><em>Passion.</em></h2>
+      <p class="about-story">
+        O2 was born in 2018 with a singular obsession: to make every dining moment unforgettable.
+        We blend culinary artistry with a cinematic atmosphere — a space where flavors breathe,
+        stories are told, and memories are crafted one plate at a time.
+      </p>
+
+      <div class="about-highlights">
+        <div class="about-highlight">
+          <div class="about-hl-icon">🌟</div>
+          <div>
+            <div class="about-hl-title">Michelin-Starred Excellence</div>
+            <div class="about-hl-text">Recognized globally for culinary innovation and impeccable service standards.</div>
+          </div>
+        </div>
+        <div class="about-highlight">
+          <div class="about-hl-icon">🌿</div>
+          <div>
+            <div class="about-hl-title">Farm-to-Table Philosophy</div>
+            <div class="about-hl-text">Every ingredient sourced ethically from our network of artisan farms worldwide.</div>
+          </div>
+        </div>
+        <div class="about-highlight">
+          <div class="about-hl-icon">🍷</div>
+          <div>
+            <div class="about-hl-title">Curated Wine Cellar</div>
+            <div class="about-hl-text">Over 400 labels from 30 countries, selected by our Master Sommelier.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">★</div>
+          <div class="timeline-content">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-text">O2 opens its flagship location. Fully booked in week one.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🏆</div>
+          <div class="timeline-content">
+            <div class="timeline-year">2020</div>
+            <div class="timeline-text">Awarded Best Luxury Restaurant by the International Culinary Institute.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🌍</div>
+          <div class="timeline-content">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-text">Global expansion to Dubai, Tokyo, and New York. 12 locations worldwide.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">💫</div>
+          <div class="timeline-content">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-text">1 million meals served. Michelin star awarded for the third consecutive year.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MENU
+       ============================================================ -->
+  <section id="menu" aria-label="Our menu">
+    <div class="menu-header">
+      <div>
+        <div class="section-tag">Our Menu</div>
+        <h2 class="section-title">Flavor<br><em>Unleashed.</em></h2>
+      </div>
+      <div class="menu-search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" id="menu-search" placeholder="Search dishes, ingredients..." aria-label="Search menu">
+      </div>
+    </div>
+
+    <div class="menu-filters" role="group" aria-label="Filter menu by category">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="burgers">🍔 Burgers</button>
+      <button class="filter-btn" data-filter="pizza">🍕 Pizza</button>
+      <button class="filter-btn" data-filter="drinks">🍹 Drinks</button>
+      <button class="filter-btn" data-filter="desserts">🍰 Desserts</button>
+      <button class="filter-btn" data-filter="seafood">🦞 Seafood</button>
+      <button class="filter-btn" data-filter="vegan">🌿 Vegan</button>
+    </div>
+
+    <select id="menu-sort" class="menu-sort" aria-label="Sort menu items">
+      <option value="popular">Sort: Most Popular</option>
+      <option value="rating">Sort: Highest Rated</option>
+      <option value="price-asc">Sort: Price Low → High</option>
+      <option value="price-desc">Sort: Price High → Low</option>
+    </select>
+
+    <div id="menu-grid" role="list" aria-label="Menu items"></div>
+  </section>
+
+  <!-- CART SIDEBAR -->
+  <div id="cart-overlay" aria-hidden="true"></div>
+  <aside id="cart-sidebar" aria-label="Shopping cart">
+    <div class="cart-header">
+      <div class="cart-title">Your Order</div>
+      <button class="cart-close" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-val">$0.00</span>
+      </div>
+      <p class="cart-wa-note">Clicking below opens WhatsApp with your order 📲</p>
+      <button class="cart-checkout-btn">
+        <span>🟢 Order via WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Floating Cart FAB -->
+  <button id="cart-fab" title="View Cart" aria-label="Open cart">
+    🛒
+    <span id="cart-count" aria-live="polite"></span>
+  </button>
+
+  <!-- ============================================================
+       CHEF
+       ============================================================ -->
+  <section id="chef" aria-label="Our chef">
+    <div class="chef-img-wrap reveal-left">
+      <img class="chef-img-main" src="images/team/chef_main.jpg" alt="Executive Chef Marco Alvarez — O2 Restaurant">
+      <div class="chef-awards" aria-label="Chef awards">
+        <div class="chef-award"><span class="chef-award-icon">⭐</span> Michelin Star 2024</div>
+        <div class="chef-award"><span class="chef-award-icon">🏆</span> Chef of the Year</div>
+        <div class="chef-award"><span class="chef-award-icon">🌍</span> World's Top 50</div>
+      </div>
+    </div>
+
+    <div class="chef-content reveal-right">
+      <div class="section-tag">The Artist</div>
+      <div class="chef-name">Marco Alvarez</div>
+      <div class="chef-title">Executive Chef &amp; Founder</div>
+      <p class="chef-bio">
+        With over 20 years in Michelin-starred kitchens across Paris, Tokyo, and New York,
+        Chef Marco brings an uncompromising vision to every plate. His philosophy is simple:
+        luxury without pretension, innovation without losing soul.
+      </p>
+
+      <div class="chef-stats">
+        <div class="chef-stat">
+          <div class="chef-stat-num">20+</div>
+          <div class="chef-stat-label">Years Experience</div>
+        </div>
+        <div class="chef-stat">
+          <div class="chef-stat-num">3</div>
+          <div class="chef-stat-label">Michelin Stars</div>
+        </div>
+        <div class="chef-stat">
+          <div class="chef-stat-num">120+</div>
+          <div class="chef-stat-label">Signature Recipes</div>
+        </div>
+      </div>
+
+      <div class="chef-signature-dishes">
+        <div class="chef-sig-title">Signature Creations</div>
+        <div class="chef-sig-list">
+          <span class="chef-sig-tag">Truffle Beast</span>
+          <span class="chef-sig-tag">Lava Obsidian</span>
+          <span class="chef-sig-tag">Lobster Royale</span>
+          <span class="chef-sig-tag">Golden Elixir</span>
+          <span class="chef-sig-tag">Volcano Burger</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY
+       ============================================================ -->
+  <section id="gallery" aria-label="Photo gallery">
+    <div class="section-tag reveal">Gallery</div>
+    <h2 class="section-title reveal">A Feast<br><em>for the Eyes.</em></h2>
+    <p class="section-sub reveal">Every corner of O2 is a visual statement. Every dish, a photograph.</p>
+
+    <div class="gallery-filters reveal" role="group" aria-label="Filter gallery">
+      <button class="gallery-filter-btn active" data-filter="all">All</button>
+      <button class="gallery-filter-btn" data-filter="interior">Interior</button>
+      <button class="gallery-filter-btn" data-filter="cuisine">Cuisine</button>
+      <button class="gallery-filter-btn" data-filter="kitchen">Kitchen</button>
+      <button class="gallery-filter-btn" data-filter="ambiance">Ambiance</button>
+      <button class="gallery-filter-btn" data-filter="bar">Bar</button>
+    </div>
+
+    <div class="gallery-grid" role="list" aria-label="Gallery images"></div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" aria-label="Close image">×</button>
+    <img src="" alt="Gallery image enlarged">
+  </div>
+
+  <!-- ============================================================
+       SPECIAL OFFERS
+       ============================================================ -->
+  <section id="offers" aria-label="Special offers">
+    <div class="section-tag reveal">Limited Offers</div>
+    <h2 class="section-title reveal">Unmissable<br><em>Deals.</em></h2>
+    <p class="section-sub reveal">Exclusive experiences at extraordinary value. For a limited time only.</p>
+    <div class="offers-grid"></div>
+  </section>
+
+  <!-- ============================================================
+       REVIEWS
+       ============================================================ -->
+  <section id="reviews" aria-label="Customer reviews">
+    <div class="section-tag reveal">Testimonials</div>
+    <h2 class="section-title reveal">Voices of<br><em>Delight.</em></h2>
+    <p class="section-sub reveal">Hear from the guests who've experienced the O2 world.</p>
+    <div class="reviews-track-wrap">
+      <div class="reviews-track" aria-live="off"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESERVATION
+       ============================================================ -->
+  <section id="reservation" aria-label="Make a reservation">
+    <div class="reservation-info reveal-left">
+      <div class="section-tag">Reserve</div>
+      <h2 class="section-title">Secure Your<br><em>Table.</em></h2>
+
+      <div class="reservation-detail">
+        <div class="res-icon" aria-hidden="true">📍</div>
+        <div>
+          <div class="res-label">Location</div>
+          <div class="res-value">12 Gourmet Boulevard, Downtown District</div>
+        </div>
+      </div>
+      <div class="reservation-detail">
+        <div class="res-icon" aria-hidden="true">⏰</div>
+        <div>
+          <div class="res-label">Opening Hours</div>
+          <div class="res-value">Mon–Thu: 12PM – 11PM<br>Fri–Sun: 11AM – 1AM</div>
+        </div>
+      </div>
+      <div class="reservation-detail">
+        <div class="res-icon" aria-hidden="true">📞</div>
+        <div>
+          <div class="res-label">Contact</div>
+          <div class="res-value"><a href="tel:+15550200200" style="color:inherit">+1 (555) 020-0200</a></div>
+        </div>
+      </div>
+      <div class="reservation-detail">
+        <div class="res-icon" aria-hidden="true">✉️</div>
+        <div>
+          <div class="res-label">Email</div>
+          <div class="res-value"><a href="mailto:hello@o2restaurant.com" style="color:inherit">hello@o2restaurant.com</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="res-form reveal-right">
+      <form id="res-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="res-name">Full Name</label>
+            <input id="res-name" type="text" class="form-input" placeholder="Your name" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="res-phone">Phone</label>
+            <input id="res-phone" type="tel" class="form-input" placeholder="+1 555 000 0000" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="res-date">Date</label>
+            <input id="res-date" type="date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="res-time">Time</label>
+            <input id="res-time" type="time" class="form-input" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="res-guests">Number of Guests</label>
+          <select id="res-guests" class="form-select">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5–6 Guests</option>
+            <option>7–10 Guests</option>
+            <option>Private Event (10+)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="res-notes">Special Requests</label>
+          <textarea id="res-notes" class="form-textarea" placeholder="Dietary requirements, celebrations, preferences..."></textarea>
+        </div>
+        <button type="submit" class="form-submit"><span>📲 Send Reservation via WhatsApp →</span></button>
+        <p class="formspree-notice">
+          📧 Want email copies too? Add your Formspree ID in <code>script.js</code> — 
+          <a href="https://formspree.io" target="_blank" rel="noopener">formspree.io</a> (free)
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <div id="res-success" role="dialog" aria-label="Reservation confirmed">
+    <div class="success-card">
+      <div class="success-icon" aria-hidden="true">🎉</div>
+      <div class="success-title">Reservation Sent!</div>
+      <p class="success-sub">
+        WhatsApp has opened with your reservation details.<br>
+        Send the message to confirm your table.<br><br>
+        <span style="color:rgba(255,255,255,0.35);font-size:12px">We'll reply within minutes to confirm. See you soon! 🍽️</span>
+      </p>
+      <button class="btn-primary success-close"><span>Got it!</span></button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-logo-wrap">
+        <div class="footer-logo">O2</div>
+        <p class="footer-tagline">Where flavor breathes.<br>A futuristic food experience.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" title="Instagram" aria-label="O2 on Instagram">📸</a>
+          <a href="#" class="social-icon" title="TikTok" aria-label="O2 on TikTok">🎵</a>
+          <a href="#" class="social-icon" title="Facebook" aria-label="O2 on Facebook">📘</a>
+          <a href="#" class="social-icon" title="Twitter / X" aria-label="O2 on Twitter">🐦</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#chef">Our Chef</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#offers">Special Offers</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Opening Hours</div>
+        <div class="footer-hours">
+          <div class="footer-hour"><span>Mon–Thu</span><span>12PM – 11PM</span></div>
+          <div class="footer-hour"><span>Friday</span><span>12PM – 1AM</span></div>
+          <div class="footer-hour"><span>Saturday</span><span class="open">11AM – 1AM ●</span></div>
+          <div class="footer-hour"><span>Sunday</span><span class="open">11AM – 11PM ●</span></div>
+        </div>
+        <div style="margin-top:20px">
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📞</span>
+            <a href="tel:+15550200200" style="color:inherit">+1 (555) 020-0200</a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">✉️</span>
+            <a href="mailto:hello@o2restaurant.com" style="color:inherit">hello@o2restaurant.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span>12 Gourmet Blvd, Downtown</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Newsletter</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.4);margin-bottom:16px;line-height:1.6;">
+          Get exclusive offers and chef's specials delivered to your inbox.
+        </p>
+        <div class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="your@email.com" aria-label="Email for newsletter">
+          <button class="newsletter-btn" aria-label="Subscribe">→</button>
+        </div>
+        <p style="font-size:10px;color:rgba(255,255,255,0.2);margin-top:10px">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+
+    <div class="footer-divider">
+      <div class="footer-glow-line"></div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 O2 Restaurant. All rights reserved.</span>
+      <span style="display:flex;align-items:center;gap:6px">
+        <span>Crafted with</span>
+        <span style="color:#FF3B3B">❤️</span>
+        <span>for extraordinary dining</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODALS
+       ============================================================ -->
+
+  <!-- Quick Preview Modal -->
+  <div id="quick-preview" role="dialog" aria-label="Item preview">
+    <div class="preview-card"></div>
+  </div>
+
+  <!-- Lightbox (declared above in gallery) -->
+
+  <!-- AI Meal Spotlight -->
+  <div id="spotlight" role="region" aria-label="Chef's recommendation">
+    <div class="spotlight-header">
+      <div class="spotlight-dot" aria-hidden="true"></div>
+      Chef Recommends Tonight
+      <button class="spotlight-close" aria-label="Close recommendation" style="margin-left:auto">×</button>
+    </div>
+    <img class="spotlight-img" src="" alt="Chef's recommended dish">
+    <div class="spotlight-name">Loading...</div>
+    <div class="spotlight-desc">Finding tonight's special...</div>
+    <div class="spotlight-footer">
+      <div class="spotlight-price">$--</div>
+      <a href="#menu" class="btn-outline" style="padding:8px 16px;font-size:11px">View Menu</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MOBILE BOTTOM NAV
+       ============================================================ -->
+  <nav id="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-items">
+      <a href="#hero" class="mobile-nav-item active" data-section="hero">
+        <span class="mobile-nav-icon" aria-hidden="true">🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="#menu" class="mobile-nav-item" data-section="menu">
+        <span class="mobile-nav-icon" aria-hidden="true">🍽️</span>
+        <span>Menu</span>
+      </a>
+      <a href="#reservation" class="mobile-nav-item" data-section="reservation">
+        <span class="mobile-nav-icon" aria-hidden="true">📅</span>
+        <span>Book</span>
+      </a>
+      <a href="#gallery" class="mobile-nav-item" data-section="gallery">
+        <span class="mobile-nav-icon" aria-hidden="true">📷</span>
+        <span>Gallery</span>
+      </a>
+      <a href="#offers" class="mobile-nav-item" data-section="offers">
+        <span class="mobile-nav-icon" aria-hidden="true">🔖</span>
+        <span>Deals</span>
+      </a>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
